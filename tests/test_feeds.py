@@ -5,6 +5,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 SCHEMA = {'groups': ('id', 'signer', 'partition', 'threshold', 'starts'), 'holdings': ('id', 'group', 'custodian', 'share', 'medium', 'status', 'observed'), 'witnesses': ('id', 'custodian', 'group', 'holding', 'request', 'verified_at'), 'issuance': ('id', 'partition', 'signer', 'organization', 'purpose', 'subject', 'requested'), 'vault_receipts': ('id', 'partition', 'group', 'request', 'state', 'credential', 'occurred', 'received'), 'lifecycle_requests': ('id', 'signer', 'partition', 'from_group', 'to_group', 'action', 'requested')}
+RELATIONS = [('holdings', ('group',), 'groups', ('id',)), ('witnesses', ('holding', 'custodian', 'group'), 'holdings', ('id', 'custodian', 'group')), ('witnesses', ('request',), 'issuance', ('id',)), ('vault_receipts', ('group', 'partition'), 'groups', ('id', 'partition')), ('issuance', ('partition', 'signer'), 'groups', ('partition', 'signer'))]
 
 
 class FixtureContract(unittest.TestCase):
@@ -21,6 +22,19 @@ class FixtureContract(unittest.TestCase):
                         self.assertIs(type(row[field]), int)
                     if "occurred" in row and "received" in row:
                         self.assertLessEqual(row["occurred"], row["received"])
+
+    def test_cross_source_references(self):
+        feeds = {
+            name: json.loads((ROOT / "feeds" / (name + ".json")).read_text())
+            for name in SCHEMA
+        }
+        for source, fields, target, target_fields in RELATIONS:
+            with self.subTest(source=source, target=target, link=fields):
+                keys = {tuple(row[key] for key in target_fields) for row in feeds[target]}
+                for row in feeds[source]:
+                    ref = tuple(row[key] for key in fields)
+                    if None not in ref:
+                        self.assertIn(ref, keys)
 
     def test_reference_from_service_directory(self):
         catalog = json.loads((ROOT / "feeds" / "index.json").read_text())

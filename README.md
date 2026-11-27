@@ -15,6 +15,7 @@
 | `issuance.json` | 仓库身份管理端 | 请求先由其分区办理，目的绑定到将签发的人员身份。 |
 | `vault_receipts.json` | 托管方 | 切换、签发、永久销毁的回执各自核实原分区和调用；credential 为公开引用。 |
 | `lifecycle_requests.json` | 托管管理台 | 实际激活或销毁由托管回执证实，requested 只表示提交时间。 |
+
 ## 本地运行
 
 使用 Python 3.11 标准库。启动只读资料服务后可查看各来源当前准备好的输入文件：
@@ -29,4 +30,4 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory feeds
 python3 -m unittest discover -s tests -v
 ```
 
-测试核对演练资料的字段与索引引用。
+测试核对演练资料的字段、索引及来源间的引用。
