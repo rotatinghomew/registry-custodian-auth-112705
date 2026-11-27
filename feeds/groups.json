@@ -1,0 +1,30 @@
+[
+  {
+    "id": "gr-n1",
+    "signer": "issuer-main",
+    "partition": "north",
+    "threshold": 2,
+    "starts": 1
+  },
+  {
+    "id": "gr-n2",
+    "signer": "issuer-main",
+    "partition": "north",
+    "threshold": 2,
+    "starts": 30
+  },
+  {
+    "id": "gr-s1",
+    "signer": "issuer-main",
+    "partition": "south",
+    "threshold": 2,
+    "starts": 1
+  },
+  {
+    "id": "gr-s2",
+    "signer": "issuer-main",
+    "partition": "south",
+    "threshold": 2,
+    "starts": 30
+  }
+]

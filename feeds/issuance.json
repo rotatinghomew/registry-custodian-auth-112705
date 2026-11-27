@@ -1,0 +1,29 @@
+[
+  {
+    "id": "fs-1",
+    "partition": "north",
+    "signer": "issuer-main",
+    "organization": "stock-a",
+    "purpose": "staff",
+    "subject": "employee-7",
+    "requested": 24
+  },
+  {
+    "id": "fs-2",
+    "partition": "north",
+    "signer": "issuer-main",
+    "organization": "stock-a",
+    "purpose": "staff",
+    "subject": "employee-6",
+    "requested": 31
+  },
+  {
+    "id": "fs-3",
+    "partition": "south",
+    "signer": "issuer-main",
+    "organization": "stock-b",
+    "purpose": "staff",
+    "subject": "employee-4",
+    "requested": 24
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "vr-1",
+    "partition": "north",
+    "group": "gr-n2",
+    "request": "sw-n",
+    "state": "ready",
+    "credential": null,
+    "occurred": 33,
+    "received": 35
+  },
+  {
+    "id": "vr-2",
+    "partition": "south",
+    "group": "gr-s2",
+    "request": "sw-s",
+    "state": "activated",
+    "credential": null,
+    "occurred": 37,
+    "received": 37
+  },
+  {
+    "id": "vr-3",
+    "partition": "north",
+    "group": "gr-n2",
+    "request": "sw-n",
+    "state": "unknown",
+    "credential": null,
+    "occurred": 37,
+    "received": 38
+  },
+  {
+    "id": "vr-4",
+    "partition": "south",
+    "group": "gr-s1",
+    "request": "fs-3",
+    "state": "issued",
+    "credential": "cred-33",
+    "occurred": 29,
+    "received": 41
+  },
+  {
+    "id": "vr-5",
+    "partition": "north",
+    "group": "gr-n1",
+    "request": "fs-1",
+    "state": "issued",
+    "credential": "cred-11",
+    "occurred": 36,
+    "received": 46
+  },
+  {
+    "id": "vr-6",
+    "partition": "north",
+    "group": "gr-n2",
+    "request": "sw-n",
+    "state": "activated",
+    "credential": null,
+    "occurred": 41,
+    "received": 42
+  },
+  {
+    "id": "vr-7",
+    "partition": "north",
+    "group": "gr-n1",
+    "request": "de-n",
+    "state": "unknown",
+    "credential": null,
+    "occurred": 50,
+    "received": 50
+  },
+  {
+    "id": "vr-8",
+    "partition": "north",
+    "group": "gr-n1",
+    "request": "de-n",
+    "state": "destroyed",
+    "credential": null,
+    "occurred": 53,
+    "received": 55
+  }
+]

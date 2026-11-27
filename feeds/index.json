@@ -1,0 +1,13 @@
+{
+  "time_origin": "2026-11-27T00:00:00Z",
+  "time_unit": "minute",
+  "sample_ref": "vault_receipts/vr-5",
+  "sources": {
+    "groups": "身份管理部门",
+    "holdings": "托管设备和管理人目录",
+    "witnesses": "管理人证明方",
+    "issuance": "仓库身份管理端",
+    "vault_receipts": "托管方",
+    "lifecycle_requests": "托管管理台"
+  }
+}

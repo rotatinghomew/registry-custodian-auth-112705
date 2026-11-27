@@ -1,0 +1,29 @@
+[
+  {
+    "id": "sw-n",
+    "signer": "issuer-main",
+    "partition": "north",
+    "from_group": "gr-n1",
+    "to_group": "gr-n2",
+    "action": "activate",
+    "requested": 31
+  },
+  {
+    "id": "sw-s",
+    "signer": "issuer-main",
+    "partition": "south",
+    "from_group": "gr-s1",
+    "to_group": "gr-s2",
+    "action": "activate",
+    "requested": 31
+  },
+  {
+    "id": "de-n",
+    "signer": "issuer-main",
+    "partition": "north",
+    "from_group": "gr-n1",
+    "to_group": "gr-n2",
+    "action": "destroy",
+    "requested": 50
+  }
+]
